@@ -1,0 +1,19 @@
+{
+	"name": "xcode build server",
+	"version": "0.2",
+	"bspVersion": "2.0",
+	"languages": [
+		"c",
+		"cpp",
+		"objective-c",
+		"objective-cpp",
+		"swift"
+	],
+	"argv": [
+		"/opt/homebrew/bin/xcode-build-server"
+	],
+	"workspace": "/Users/minimalist/Documents/development/iOS/test-first-app/test-first-app.xcodeproj/project.xcworkspace",
+	"build_root": "/Users/minimalist/Library/Developer/Xcode/DerivedData/test-first-app-cjfxsyorcctwametxlurpucookot",
+	"scheme": "test-first-app",
+	"kind": "xcode"
+}
